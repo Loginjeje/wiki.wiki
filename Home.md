@@ -4,3 +4,8 @@ Process
 https://learn.microsoft.com/es-es/dotnet/api/system.diagnostics.process?view=net-10.0
 # Descripció de la funció del control
 El component Process permet a el teu Windows form interactuí amb altres parts del ordinador com controlar aplicacions externes al form
+# Propietats més significatives
+StartInfo: És el conjunt de configuració principal per iniciar el procés.
+FileName: Indica la ruta del programa (ex: .exe) o el fitxer que es vol obrir.
+Arguments: Permet passar ordres addicionals al programa en obrir-se.
+WindowStyle: Defineix si la finestra del nou programa apareix normal, maximitzada, minimitzada o oculta.
