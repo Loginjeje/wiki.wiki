@@ -28,6 +28,8 @@ Associaes el mètode .Start() a l'esdeveniment Click d'un botó. Quan fas clic, 
 
 # Demostració en vídeo de les capacitats del control
 <img width="1126" height="817" alt="image" src="https://github.com/user-attachments/assets/1426db02-f5f2-43da-965e-3e805dc2d8ac" />
+# Link Snippet
+https://github.com/Loginjeje/wiki/blob/80a83ceaf6606e9a54d0e1395bbc47caa53dc7e3/WinFormsApp1/Form1.cs#L20C1-L24C1
 
 # Codi de referència per l'snippet
        private void button1_Click(object sender, EventArgs e)
