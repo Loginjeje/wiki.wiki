@@ -12,3 +12,9 @@ FileName: Indica la ruta del programa (ex: .exe) o el fitxer que es vol obrir.
 Arguments: Permet passar ordres addicionals al programa en obrir-se.
 
 WindowStyle: Defineix si la finestra del nou programa apareix normal, maximitzada, minimitzada o oculta.
+# Events més significatius
+OutputDataReceived: Recull el text o dades que el programa extern va generant mentre s'executa.
+
+ErrorDataReceived: S'activa si el programa extern detecta un error i envia informació sobre la fallada.
+
+Exited: S'activa quan el programa extern es tanca.
