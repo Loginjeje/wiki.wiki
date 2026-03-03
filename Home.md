@@ -29,4 +29,4 @@ Associaes el mètode .Start() a l'esdeveniment Click d'un botó. Quan fas clic, 
 # Demostració en vídeo de les capacitats del control
 <img width="1126" height="817" alt="image" src="https://github.com/user-attachments/assets/1426db02-f5f2-43da-965e-3e805dc2d8ac" />
 
-
+# Codi de referència per l'snippet
